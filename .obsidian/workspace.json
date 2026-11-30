@@ -1,0 +1,230 @@
+{
+  "main": {
+    "id": "c635e2ba2e36b1cb",
+    "type": "split",
+    "children": [
+      {
+        "id": "ba8a6095f768d089",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f43a9561fcc1698",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projet d'étude/Fonctionnalité/04 - Support/Chatbot.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Chatbot"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5f2256ceb45fabe1",
+    "type": "split",
+    "children": [
+      {
+        "id": "3d95876e01d2a472",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "47f3bedf73fdcd7e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "c31bd407f4d51823",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "73ba2821f6d132b4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e2e3748136cbde7e",
+    "type": "split",
+    "children": [
+      {
+        "id": "75fa24aaf6e88364",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2b12df20430e20e6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Projet d'étude/Cahier des charges.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétroliens"
+            }
+          },
+          {
+            "id": "61947173b160853b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Projet d'étude/Cahier des charges.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants"
+            }
+          },
+          {
+            "id": "345fcf5dc1f14888",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "a29b6be050709e87",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "37cf6a21a9359d38",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Projet d'étude/Cahier des charges.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer un nouveau canvas": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "9f43a9561fcc1698",
+  "lastOpenFiles": [
+    "Projet d'étude/Fonctionnalité/01 - Catalogue/Page produit SaaS.md",
+    "Projet d'étude/Fonctionnalité/01 - Catalogue/Page catégorie.md",
+    "Projet d'étude/Fonctionnalité/01 - Catalogue/_Index Catalogue.md",
+    "Projet d'étude/Fonctionnalité/01 - Catalogue/Page d'accueil.md",
+    "Projet d'étude/Cahier des charges.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse/_Index Transverse.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse/Sécurité.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse/Performance.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse/Pagination.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse/Layout.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse/i18n et RTL.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse/Design system.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse/Accessibilité.md",
+    "Projet d'étude/Fonctionnalité/06 - Transverse",
+    "Projet d'étude/Fonctionnalité/05 - Backoffice/_Index Backoffice.md",
+    "Projet d'étude/Fonctionnalité/05 - Backoffice/Tableau de bord des ventes.md",
+    "Projet d'étude/Fonctionnalité/05 - Backoffice/Personnalisation de l'accueil.md",
+    "Projet d'étude/Fonctionnalité/05 - Backoffice/Gestion des produits.md",
+    "Projet d'étude/Fonctionnalité/05 - Backoffice/Gestion des commandes.md",
+    "Projet d'étude/Fonctionnalité/05 - Backoffice/Accès et 2FA.md",
+    "Projet d'étude/Fonctionnalité/05 - Backoffice",
+    "Projet d'étude/Fonctionnalité/04 - Support/_Index Support.md",
+    "Projet d'étude/Fonctionnalité/04 - Support/Formulaire de contact.md",
+    "Projet d'étude/Fonctionnalité/04 - Support/Chatbot.md",
+    "Projet d'étude/Fonctionnalité/04 - Support",
+    "Projet d'étude/Fonctionnalité/01 - Catalogue/Recherche et filtres.md",
+    "Projet d'étude/Fonctionnalité/01 - Catalogue",
+    "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1/_Index V2.md",
+    "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1/Suivi analytics.md",
+    "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1/Promotions et codes de réduction.md",
+    "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1",
+    "Projet d'étude/Fonctionnalité/03 - Compte utilisateur",
+    "Projet d'étude/Fonctionnalité/02 - Commande",
+    "Projet d'étude/Fonctionnalité",
+    "Projet d'étude/Nouveau dossier"
+  ]
+}
