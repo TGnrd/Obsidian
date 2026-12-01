@@ -1,6 +1,6 @@
 Protection des personnes, de leur informations professionnelles.
 
-``Normes et standard : oblige (ISO)``
+``Normes et standard : oblige (ISO 27001)``
 
 ``La réglementation : contraint (RGPD, NIS 2, DORA, DSA, Act IA)``
 

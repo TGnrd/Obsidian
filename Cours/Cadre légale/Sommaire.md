@@ -1,6 +1,9 @@
-### [[Enjeux juridiques des projets informatiques]]
-### [[Sources du droit]]
-### [[Protection des données et RGPD]]
-### [[Sécurité de l'information et conformité]]
 ### [[Cadre contractuel]]
+### [[Enjeux juridiques des projets informatiques]]
+### [[Les chartes informatiques]]
+### [[Les sources du droit]]
 ### [[Numérique responsable et conformité]]
+### [[Protection des données et RGPD]]
+### [[RSE]]
+### [[Sécurité de l'information et conformité]]
+
