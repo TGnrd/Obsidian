@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ba8a6095f768d089",
+        "id": "3c010b8ba15732b9",
         "type": "tabs",
         "children": [
           {
-            "id": "9f43a9561fcc1698",
+            "id": "e37aca300c3cdae0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Projet d'étude/Fonctionnalité/04 - Support/Chatbot.md",
+                "file": "Cours/Cadre légale/Protection des données et RGPD.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chatbot"
+              "title": "Protection des données et RGPD"
             }
           }
         ]
@@ -189,8 +189,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9f43a9561fcc1698",
+  "active": "e37aca300c3cdae0",
   "lastOpenFiles": [
+    "Cours/Cadre légale/Protection des données et RGPD.md",
+    "Cours/Cadre légale/Sommaire.md",
+    "Cours/Cadre légale/Enjeux juridiques des projets informatiques.md",
+    "Cours/Cadre légale/Numérique responsable et conformité.md",
+    "Cours/Cadre légale/Cadre contractuel.md",
+    "Cours/Cadre légale/Sécurité de l'information et conformité.md",
+    "Cours/Cadre légale/Sources du droit.md",
+    "Projet d'étude/Fonctionnalité/04 - Support/Chatbot.md",
+    "Cours/Cadre légale/Sans titre",
+    "Cours/Cadre légale",
+    "Cours",
     "Projet d'étude/Fonctionnalité/01 - Catalogue/Page produit SaaS.md",
     "Projet d'étude/Fonctionnalité/01 - Catalogue/Page catégorie.md",
     "Projet d'étude/Fonctionnalité/01 - Catalogue/_Index Catalogue.md",
@@ -210,21 +221,11 @@
     "Projet d'étude/Fonctionnalité/05 - Backoffice/Personnalisation de l'accueil.md",
     "Projet d'étude/Fonctionnalité/05 - Backoffice/Gestion des produits.md",
     "Projet d'étude/Fonctionnalité/05 - Backoffice/Gestion des commandes.md",
-    "Projet d'étude/Fonctionnalité/05 - Backoffice/Accès et 2FA.md",
     "Projet d'étude/Fonctionnalité/05 - Backoffice",
-    "Projet d'étude/Fonctionnalité/04 - Support/_Index Support.md",
-    "Projet d'étude/Fonctionnalité/04 - Support/Formulaire de contact.md",
-    "Projet d'étude/Fonctionnalité/04 - Support/Chatbot.md",
     "Projet d'étude/Fonctionnalité/04 - Support",
-    "Projet d'étude/Fonctionnalité/01 - Catalogue/Recherche et filtres.md",
     "Projet d'étude/Fonctionnalité/01 - Catalogue",
-    "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1/_Index V2.md",
-    "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1/Suivi analytics.md",
-    "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1/Promotions et codes de réduction.md",
     "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1",
     "Projet d'étude/Fonctionnalité/03 - Compte utilisateur",
-    "Projet d'étude/Fonctionnalité/02 - Commande",
-    "Projet d'étude/Fonctionnalité",
-    "Projet d'étude/Nouveau dossier"
+    "Projet d'étude/Fonctionnalité/02 - Commande"
   ]
 }
