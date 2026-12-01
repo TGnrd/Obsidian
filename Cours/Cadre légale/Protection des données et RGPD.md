@@ -24,7 +24,7 @@ Collecte → Traitement → Archivage
 	- Procédures, Contrats
 
 ### Données personnelles :
-**Toute information se repportant à une personne physique identifiée ou identifiable**
+**Toute information se rapportant à une personne physique identifiée ou identifiable**
 Informations d'identification : nom, prénom, date de naissance, adresse, numéro de téléphone, courriel
 ### Données sensibles :
 Origine raciale ou éthnique
