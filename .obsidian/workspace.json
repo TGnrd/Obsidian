@@ -11,32 +11,13 @@
             "id": "e37aca300c3cdae0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Cours/Cadre légale/Les sources du droit.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Les sources du droit"
-            }
-          },
-          {
-            "id": "f15e1de2b3a03caa",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Cours/Cadre légale/Sommaire.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Sommaire"
+              "title": "Nouvel onglet"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -204,11 +185,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f15e1de2b3a03caa",
+  "active": "e37aca300c3cdae0",
   "lastOpenFiles": [
+    "Cours/Gestion de projet avancé/Cadrer le projet.md",
+    "Cours/Gestion de projet avancé/Communiquer → réunion périodique et compte rendu.md",
+    "Cours/Gestion de projet avancé/Définir la solution technique.md",
+    "Cours/Gestion de projet avancé/Estimer les charges.md",
+    "Cours/Gestion de projet avancé/Gérer les risques.md",
+    "Cours/Gestion de projet avancé/Gérer son temps et prioriser.md",
+    "Cours/Gestion de projet avancé/Sommaire.md",
+    "Cours/Gestion de projet avancé/Piloter → indicateurs ,valeur acquise et tableau de bord.md",
+    "Cours/Gestion de projet avancé/Organiser les responsabilités et suivre les actions.md",
+    "Cours/Gestion de projet avancé/Planifier le projet.md",
+    "Cours/Gestion de projet avancé/Valoriser le projet et construire le budget.md",
+    "Cours/Cadre légale/Sommaire.md",
+    "Cours/Gestion de projet avancé",
     "Cours/Cadre légale/RSE.md",
     "Cours/Cadre légale/Protection des données et RGPD.md",
-    "Cours/Cadre légale/Sommaire.md",
     "Cours/Cadre légale/Propriété intellectuelle.md",
     "Cours/Cadre légale/Numérique responsable et conformité.md",
     "Cours/Cadre légale/Numérique au travail.md",
@@ -224,23 +217,11 @@
     "Cours",
     "Projet d'étude/Fonctionnalité/01 - Catalogue/Page produit SaaS.md",
     "Projet d'étude/Fonctionnalité/01 - Catalogue/Page catégorie.md",
-    "Projet d'étude/Fonctionnalité/01 - Catalogue/_Index Catalogue.md",
-    "Projet d'étude/Fonctionnalité/01 - Catalogue/Page d'accueil.md",
-    "Projet d'étude/Cahier des charges.md",
-    "Projet d'étude/Fonctionnalité/06 - Transverse/_Index Transverse.md",
-    "Projet d'étude/Fonctionnalité/06 - Transverse/Sécurité.md",
-    "Projet d'étude/Fonctionnalité/06 - Transverse/Performance.md",
-    "Projet d'étude/Fonctionnalité/06 - Transverse/Pagination.md",
-    "Projet d'étude/Fonctionnalité/06 - Transverse/Layout.md",
-    "Projet d'étude/Fonctionnalité/06 - Transverse/i18n et RTL.md",
-    "Projet d'étude/Fonctionnalité/06 - Transverse/Design system.md",
-    "Projet d'étude/Fonctionnalité/06 - Transverse/Accessibilité.md",
     "Projet d'étude/Fonctionnalité/06 - Transverse",
     "Projet d'étude/Fonctionnalité/05 - Backoffice",
     "Projet d'étude/Fonctionnalité/04 - Support",
     "Projet d'étude/Fonctionnalité/01 - Catalogue",
     "Projet d'étude/Fonctionnalité/99 - Hors périmètre V1",
-    "Projet d'étude/Fonctionnalité/03 - Compte utilisateur",
-    "Projet d'étude/Fonctionnalité/02 - Commande"
+    "Projet d'étude/Fonctionnalité/03 - Compte utilisateur"
   ]
 }
